@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scroll and Blink Program</title>
+    <style>
+        body{
+            font-family:'Times New Roman', Times, serif;
+            padding: 10px;
+            display: flex;
+            margin: 10vh;
+            overflow:hidden;
+        }
+
+        .scrolltext{
+            position:absolute;
+            white-space: nowrap;
+            animation: scrollText 10s linear infinite;
+            padding:20%
+        }
+        .blinktext{
+            animation: blinkText 10s alternate infinite;
+
+        }
+        @keyframes scrollText{
+            0%{
+                transform: translateX(100%);
+            }
+            100%{
+                transform: translateX(-100%)
+            }
+        }
+        @keyframes blinkText {
+            0%,
+            100%{
+                opacity:1;
+            }
+            50% {
+                opacity:0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="scrolltext">
+        <h2 style="color:rgb(255, 0, 8)">This is scrolling text from  left to right</h2>
+    </div>
+    
+    <div class="blinktext">
+    <h2 style="color:rgb(9, 11, 117)">This is blinking text: blinks at regular interval</h2>
+   </div>
+</body>
+</html>
